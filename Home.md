@@ -2,8 +2,9 @@
 
 Oeuvre is an Experimental Testbed for Evolutionary Architecture
 
-## Oeuvre
+**Oeuvre**
 /ˈəːvr(ə)/
+
 Noun
 
 Pronounced as: uh·vruh | noun: oeuvre; plural noun: oeuvres

@@ -1,1 +1,3 @@
+Term | Meaning
+-----|--------
 Writer

@@ -19,27 +19,16 @@ Reg 5 | On clicking the email verification link, the user is eligible to get ema
 
 ### Publishing
 
-Individuals need to register to Oeuvre to Write Articles, Rate Articles and Comment on Articles.
-
-Only users logged in to Oeuvre can Write Articles, Rate Articles and Comment on Articles.
-
-Users will have a profile page where their information and their articles will be listed.
-
-First Header | Second Header
------------- | -------------
-Content cell 1 | Content cell 2
-Content column 1 | Content column 2
-
+Requirement No  | Requirement
+----------------|-------------
+Pub 1 | Individuals need to register to Oeuvre to Write Articles, Rate Articles and Comment on Articles.
+Pub 2 | Only users logged in to Oeuvre can Write Articles, Rate Articles and Comment on Articles.
+Pub 3 | Users will have a profile page where their information and their articles will be listed.
 
 ### Roles
 
-**Writer**
+Role            | Abilities
+----------------|-------------
+**Writer**      |.   Writes Articles, Reads Other Articles, Rates Articles, Comment on Articles
 
-Writes Articles
-Reads Other Articles
-Rates Articles
-Comment on Articles
-
-**Anonymous**
-
-Reads Articles 
+**Anonymous**.  |.  Reads Articles 

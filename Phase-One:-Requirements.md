@@ -2,10 +2,10 @@
 
 ### Homepage
 
-
-The tailored homepage displays the relevant content to the users.
-
-Anyone can read articles on Oeuvre.
+Requirement No  | Requirement
+----------------|-------------
+Hm 1 | The tailored homepage displays the relevant content to the users.
+Hm 2 | Anyone can read articles on Oeuvre.
 
 ### Registration
 

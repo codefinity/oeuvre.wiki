@@ -9,7 +9,7 @@ Anyone can read articles on Oeuvre.
 
 ### Registration
 
-Requirement No. | Requirement
+Requirement No  | Requirement
 ----------------|-------------
 Reg 1 | Anyone can register on Oeuvre.
 Reg 2 | While registering, Oeuvre needs to capture at least 10 interests of the users.

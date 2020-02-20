@@ -30,4 +30,4 @@ Pub 3 | Users will have a profile page where their information and their article
 Role            | Abilities
 ----------------|-------------
 **Writer**      |   Writes Articles, Reads Other Articles, Rates Articles, Comment on Articles
-**Anonymous**.  |  Reads Articles 
+**Anonymous**   |  Reads Articles 

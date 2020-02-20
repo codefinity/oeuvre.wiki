@@ -8,7 +8,13 @@ Only users logged in to Oeuvre can Write Articles, rate articles and comment on 
 
 Anyone can read articles on Oeuvre.
 
-Users will have a profile page where their information and their articles will be listed. -
+Users will have a profile page where their information and their articles will be listed.
+
+First Header | Second Header
+------------ | -------------
+Content cell 1 | Content cell 2
+Content column 1 | Content column 2
+
 
 ### Roles
 

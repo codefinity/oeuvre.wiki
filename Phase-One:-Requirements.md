@@ -12,10 +12,11 @@ Hm 2 | Anyone can read articles on Oeuvre.
 Requirement No  | Requirement
 ----------------|-------------
 Reg 1 | Anyone can register on Oeuvre.
-Reg 2 | While registering, Oeuvre needs to capture at least 10 interests of the users.
-Reg 3 | User should get email after registering.
-Reg 4 | Email should contain the email verification link.
-Reg 5 | On clicking the email verification link, the user is eligible to get emails from Oeuvre.
+Reg 2 | Registration must be done through email id and password.
+Reg 3 | While registering, Oeuvre needs to capture at least 10 interests of the users.
+Reg 4 | User should get email after registering.
+Reg 5 | Email should contain the email verification link.
+Reg 6 | On clicking the email verification link, the user is eligible to get emails from Oeuvre.
 
 ### Publishing
 

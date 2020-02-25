@@ -1,12 +1,11 @@
 # Requirements
 
-### Roles
+### Roles in the Application
 
 Role            | Abilities
 ----------------|-------------
 **Writer**      |   Writes Articles, Reads Other Articles, Rates Articles, Comment on Articles
 **Anonymous**   |  Reads Articles 
-
 
 ### Homepage
 

@@ -1,5 +1,13 @@
 # Requirements
 
+### Roles
+
+Role            | Abilities
+----------------|-------------
+**Writer**      |   Writes Articles, Reads Other Articles, Rates Articles, Comment on Articles
+**Anonymous**   |  Reads Articles 
+
+
 ### Homepage
 
 Requirement No  | Requirement
@@ -26,9 +34,3 @@ Pub 1 | Individuals need to register to Oeuvre to Write Articles, Rate Articles 
 Pub 2 | Only users logged in to Oeuvre can Write Articles, Rate Articles and Comment on Articles.
 Pub 3 | Users will have a profile page where their information and their articles will be listed.
 
-### Roles
-
-Role            | Abilities
-----------------|-------------
-**Writer**      |   Writes Articles, Reads Other Articles, Rates Articles, Comment on Articles
-**Anonymous**   |  Reads Articles 

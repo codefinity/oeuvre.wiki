@@ -1,3 +1,0 @@
-Term | Meaning
------|--------
-Writer
